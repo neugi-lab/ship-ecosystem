@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/logo.svg" width="170" alt="Proof of Done by NeuGI dotted spaceship"></p>
+<p align="center"><img src="assets/logo.png" width="560" alt="NeuGI PoD Proof of Done"></p>
 
 # Proof of Done by NeuGI
 

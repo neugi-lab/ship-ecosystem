@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/logo.svg" width="190" alt="NeuGI MotherShip dotted spaceship"></p>
+<p align="center"><img src="assets/logo.png" width="560" alt="NeuGI MotherShip Ecosystem"></p>
 
 # NeuGI MotherShip Rust Ecosystem
 

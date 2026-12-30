@@ -13,3 +13,14 @@ Belum: repo publik (browser GitHub neugi, parent), soak berjam-jam
 test-vm, link publik relay TLS, bundle one-liner MotherShip,
 approval UI dan status HP. Owner Beto QC Zeto koordinator Leto,
 expiry 31 Des 2026 18:00 WIB.
+
+## 30 Dec 2026 23:21 WIB, logo style disamakan
+
+Koreksi: logo lane sebelumnya dot kecil garis lengkung, tidak sesuai
+standar MotherShip proper (Rangga: lukisan caveman). Dibangun ulang
+dari grid kapal MotherShip persis 142 dot, bone/oranye/navy sama,
+motif Warp chevron, ShipDock cradle, ShipVoyage trail, PoD seal,
+semua dot diameter sama. SVG + PNG 512 tiap lane, contact sheet QC
+mata assets/logo-contact.png, generator tools/make_logos.py.
+Terpasang di assets/, crates/*/assets/, dan repo lane standalone.
+Belum: push repo publik (browser GitHub neugi, parent).
