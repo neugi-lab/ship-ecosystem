@@ -127,6 +127,7 @@ finished step whose files still hash the same.
 
 One identity across the ecosystem: navy `#070d1f`, orange `#ff7a1a`,
 bone `#f5f0e6`. Lane artwork by Rangga Prayoga Hermawan, Founder/CEO
-of NeuGI, Jakarta. Bootstrapped since 29 July 2025.
+of NeuGI, Jakarta. Bootstrapped since July 2025. Founder: Rangga
+Prayoga Hermawan, CEO, rangga@neugi.com.
 
 MIT, NeuGI team. More at [neugi.com](https://neugi.com).
