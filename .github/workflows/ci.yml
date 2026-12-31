@@ -1,0 +1,28 @@
+name: CI
+
+"on":
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Test
+        run: cargo test --release
+      - name: Smoke ship-ecosystem binaries
+        run: |
+          cargo build --release
+          test -x ./target/release/shipdock
+          test -x ./target/release/shipvoyage
+          test -x ./target/release/pod
+          test -x ./target/release/warpbrowser
+          ./target/release/shipdock doctor
+          tmp="$(mktemp -d)"
+          ./target/release/pod keygen --out-prefix "$tmp/pod-key"
+          ls -la "$tmp"
